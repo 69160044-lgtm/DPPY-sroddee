@@ -1,0 +1,4 @@
+first_name = input("sarunpat : ").strip()
+last_name = input("reddee : ").strip()
+
+print(f"Well, pleased to meet you, {sarunpat} {roddee}.")
